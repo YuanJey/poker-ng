@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-jump-flip: jumpFlip 0.6s ease-in-out forwards;
+}
+
+@keyframes jumpFlip {
+  0% {
+    transform: translateY(0) rotateY(0deg);
+  }
+  50% {
+    transform: translateY(-40px) rotateY(180deg);
+  }
+  100% {
+    transform: translateY(-40px) rotateY(360deg);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
